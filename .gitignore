@@ -10,3 +10,7 @@ config/
 .vitest/
 coverage/
 tests/fixtures/recorded/
+
+# macOS and local assistant files
+.DS_Store
+.claude/
