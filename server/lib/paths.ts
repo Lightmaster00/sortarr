@@ -84,14 +84,6 @@ export function replaceMappings(instanceId: number, rows: MappingInput[], db: Db
   return listMappings(instanceId, db)
 }
 
-export function toReal(instanceId: number, servicePath: string, db: Db = getDb()): string {
-  return toRealWith(listMappings(instanceId, db), servicePath)
-}
-
-export function toService(instanceId: number, realPath: string, db: Db = getDb()): string {
-  return toServiceWith(listMappings(instanceId, db), realPath)
-}
-
 function isDir(p: string): boolean {
   try { return fs.statSync(p).isDirectory() } catch { return false }
 }
