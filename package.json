@@ -21,7 +21,7 @@
     "bcryptjs": "^3.0.3",
     "better-sqlite3": "^12.11.1",
     "croner": "^10.0.1",
-    "nuxt": "^4.6.2",
+    "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.3",
     "zod": "^4.6.7"
   },
